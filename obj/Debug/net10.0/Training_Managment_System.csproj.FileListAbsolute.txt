@@ -1,0 +1,15 @@
+C:\Users\Administrator\Documents\GitHub\Training_Managment_System\obj\Debug\net10.0\Training_Managment_System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Documents\GitHub\Training_Managment_System\obj\Debug\net10.0\Training_Managment_System.AssemblyInfoInputs.cache
+C:\Users\Administrator\Documents\GitHub\Training_Managment_System\obj\Debug\net10.0\Training_Managment_System.AssemblyInfo.cs
+C:\Users\Administrator\Documents\GitHub\Training_Managment_System\obj\Debug\net10.0\Training_Managment_System.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Documents\GitHub\Training_Managment_System\obj\Debug\net10.0\Training_Managment_System.sourcelink.json
+C:\Users\Administrator\Documents\GitHub\Training_Managment_System\bin\Debug\net10.0\Training_Managment_System.exe
+C:\Users\Administrator\Documents\GitHub\Training_Managment_System\bin\Debug\net10.0\Training_Managment_System.deps.json
+C:\Users\Administrator\Documents\GitHub\Training_Managment_System\bin\Debug\net10.0\Training_Managment_System.runtimeconfig.json
+C:\Users\Administrator\Documents\GitHub\Training_Managment_System\bin\Debug\net10.0\Training_Managment_System.dll
+C:\Users\Administrator\Documents\GitHub\Training_Managment_System\bin\Debug\net10.0\Training_Managment_System.pdb
+C:\Users\Administrator\Documents\GitHub\Training_Managment_System\obj\Debug\net10.0\Training_Managment_System.dll
+C:\Users\Administrator\Documents\GitHub\Training_Managment_System\obj\Debug\net10.0\refint\Training_Managment_System.dll
+C:\Users\Administrator\Documents\GitHub\Training_Managment_System\obj\Debug\net10.0\Training_Managment_System.pdb
+C:\Users\Administrator\Documents\GitHub\Training_Managment_System\obj\Debug\net10.0\Training_Managment_System.genruntimeconfig.cache
+C:\Users\Administrator\Documents\GitHub\Training_Managment_System\obj\Debug\net10.0\ref\Training_Managment_System.dll

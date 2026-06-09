@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Training_Managment_System/1.0.0": {
+        "runtime": {
+          "Training_Managment_System.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Training_Managment_System/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
