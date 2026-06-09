@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Training_Managment_System")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+24b78c6188bc368c64c37542d835cc506ca50ec6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cc7fb27a7a418bf527a0a633a7e1eaca9ca778f8")]
 [assembly: System.Reflection.AssemblyProductAttribute("Training_Managment_System")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Training_Managment_System")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
